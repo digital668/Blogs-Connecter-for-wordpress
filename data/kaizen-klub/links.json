@@ -1,24 +1,17 @@
 {
  "internal": [
   {
-   "from": "https://blogs.kaizenklub.in/body-transformation-gym-koramangala/",
-   "from_title": "Best Gym in Koramangala for Body Transformation",
-   "to": "https://blogs.kaizenklub.in/nearby-gym-in-koramangala/",
-   "anchor": "Nearby Gym in Koramangala: 7 Options by Block",
-   "relevance": 0.29
+   "from": "https://blogs.kaizenklub.in/personal-trainer-near-me/",
+   "from_title": "Personal Trainer Near Me: How to Choose the Right Trainer for Your Fitness Goals",
+   "to": "https://blogs.kaizenklub.in/personal-trainer-near-me-koramangala/",
+   "anchor": "Personal Trainer Near me Koramangala, Bangalore",
+   "relevance": 0.33
   },
   {
    "from": "https://blogs.kaizenklub.in/mma-classes-near-me-koramangala/",
    "from_title": "MMA Classes Near Me in Koramangala: How to Choose the Right MMA Gym",
-   "to": "https://blogs.kaizenklub.in/nearby-gym-in-koramangala/",
-   "anchor": "Nearby Gym in Koramangala: 7 Options by Block",
-   "relevance": 0.2
-  },
-  {
-   "from": "https://blogs.kaizenklub.in/best-gym-in-koramangala/",
-   "from_title": "Best Gym in Koramangala | Kaizen Klub Strength, Recovery & MMA",
-   "to": "https://blogs.kaizenklub.in/nearby-gym-in-koramangala/",
-   "anchor": "Nearby Gym in Koramangala: 7 Options by Block",
+   "to": "https://blogs.kaizenklub.in/personal-trainer-near-me-koramangala/",
+   "anchor": "Personal Trainer Near me Koramangala, Bangalore",
    "relevance": 0.2
   },
   {
@@ -75,6 +68,27 @@
    "from_title": "How to Start Your Weight Loss Journey at the Gym as a Beginner",
    "to": "https://blogs.kaizenklub.in/cardio-vs-strength-training-for-weight-loss/",
    "anchor": "Cardio vs Strength Training for Weight Loss: Which Should You Choose?",
+   "relevance": 0.2
+  },
+  {
+   "from": "https://blogs.kaizenklub.in/body-transformation-gym-koramangala/",
+   "from_title": "Best Gym in Koramangala for Body Transformation",
+   "to": "https://blogs.kaizenklub.in/nearby-gym-in-koramangala/",
+   "anchor": "Nearby Gym in Koramangala: 7 Options by Block",
+   "relevance": 0.29
+  },
+  {
+   "from": "https://blogs.kaizenklub.in/mma-classes-near-me-koramangala/",
+   "from_title": "MMA Classes Near Me in Koramangala: How to Choose the Right MMA Gym",
+   "to": "https://blogs.kaizenklub.in/nearby-gym-in-koramangala/",
+   "anchor": "Nearby Gym in Koramangala: 7 Options by Block",
+   "relevance": 0.2
+  },
+  {
+   "from": "https://blogs.kaizenklub.in/best-gym-in-koramangala/",
+   "from_title": "Best Gym in Koramangala | Kaizen Klub Strength, Recovery & MMA",
+   "to": "https://blogs.kaizenklub.in/nearby-gym-in-koramangala/",
+   "anchor": "Nearby Gym in Koramangala: 7 Options by Block",
    "relevance": 0.2
   },
   {
