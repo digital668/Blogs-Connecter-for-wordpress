@@ -398,5 +398,17 @@
   "usage": {},
   "est_cost_usd": 0.0,
   "drafts": 0
+ },
+ {
+  "at": "2026-12-06T08:52:52+00:00",
+  "model": "claude-sonnet-5-5",
+  "articles": 0,
+  "errors": {
+   "kaizen-klub": "secret WP_PASS_KAIZEN_KLUB is not set",
+   "globel-connect": "401 invalid x-api-key (request_id: req_011ChkBuPuVjsuK57qprAk2P, path: /v1/messages, type: authentication_error)"
+  },
+  "usage": {},
+  "est_cost_usd": 0.0,
+  "drafts": 0
  }
 ]
