@@ -1,12 +1,12 @@
 {
  "test_error": "secret WP_PASS_KAIZEN_KLUB is not set",
  "paused_reason": null,
- "next_due": "scheduled day",
+ "next_due": "not this site's day in the cycle",
  "write_error": "secret WP_PASS_KAIZEN_KLUB is not set",
- "research_ok": "2026-11-30T09:54:10+00:00",
+ "research_ok": "2026-12-07T09:53:14+00:00",
  "research_error": null,
  "indexcheck_ok": "2026-11-26T09:32:58+00:00",
  "indexcheck_error": null,
- "audit_ok": "2026-11-30T09:53:26+00:00",
+ "audit_ok": "2026-12-07T09:52:28+00:00",
  "audit_error": null
 }

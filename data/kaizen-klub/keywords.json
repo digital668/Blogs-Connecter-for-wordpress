@@ -210,7 +210,7 @@
   "rank": 1
  },
  {
-  "keyword": "gym in koramangala 5th block",
+  "keyword": "gym in koramangala bangalore",
   "source": "autocomplete",
   "seed": "gym in koramangala",
   "question": false,
@@ -329,7 +329,7 @@
   "rank": 2
  },
  {
-  "keyword": "gym in koramangala 4th block",
+  "keyword": "gym in koramangala 6th block",
   "source": "autocomplete",
   "seed": "gym in koramangala",
   "question": false,
@@ -343,7 +343,7 @@
   "rank": 3
  },
  {
-  "keyword": "strength training for beginners female without equipment",
+  "keyword": "strength training for beginners at gym",
   "source": "autocomplete",
   "seed": "strength training for beginners",
   "question": false,
@@ -434,7 +434,7 @@
   "rank": 3
  },
  {
-  "keyword": "gym in koramangala bangalore",
+  "keyword": "gym in koramangala 4th block",
   "source": "autocomplete",
   "seed": "gym in koramangala",
   "question": false,
@@ -448,7 +448,7 @@
   "rank": 4
  },
  {
-  "keyword": "strength training for beginners at gym",
+  "keyword": "strength training for beginners at home without equipment",
   "source": "autocomplete",
   "seed": "strength training for beginners",
   "question": false,
@@ -497,13 +497,6 @@
   "rank": 4
  },
  {
-  "keyword": "strength training for beginners at home without equipment",
-  "source": "autocomplete",
-  "seed": "strength training for beginners",
-  "question": false,
-  "rank": 4
- },
- {
   "keyword": "mma coaching in bangalore",
   "source": "autocomplete",
   "seed": "mma classes in bangalore",
@@ -525,7 +518,7 @@
   "rank": 4
  },
  {
-  "keyword": "gym in koramangala 6th block",
+  "keyword": "gym in koramangala 1st block",
   "source": "autocomplete",
   "seed": "gym in koramangala",
   "question": false,
@@ -539,7 +532,7 @@
   "rank": 5
  },
  {
-  "keyword": "strength training for beginners near me",
+  "keyword": "strength training for beginners female without equipment",
   "source": "autocomplete",
   "seed": "strength training for beginners",
   "question": false,
@@ -623,7 +616,7 @@
   "rank": 5
  },
  {
-  "keyword": "gym in koramangala 1st block",
+  "keyword": "gym in koramangala 5th block",
   "source": "autocomplete",
   "seed": "gym in koramangala",
   "question": false,
@@ -637,7 +630,7 @@
   "rank": 6
  },
  {
-  "keyword": "strength training for beginners over 50",
+  "keyword": "strength training for beginners near me",
   "source": "autocomplete",
   "seed": "strength training for beginners",
   "question": false,
@@ -655,6 +648,13 @@
   "source": "autocomplete",
   "seed": "strength training for beginners",
   "question": true,
+  "rank": 6
+ },
+ {
+  "keyword": "strength training for beginners women over 40",
+  "source": "autocomplete",
+  "seed": "strength training for beginners",
+  "question": false,
   "rank": 6
  },
  {
@@ -721,7 +721,7 @@
   "rank": 7
  },
  {
-  "keyword": "strength training for beginners no equipment",
+  "keyword": "strength training for beginners over 50",
   "source": "autocomplete",
   "seed": "strength training for beginners",
   "question": false,
@@ -753,13 +753,6 @@
   "source": "autocomplete",
   "seed": "strength training for beginners",
   "question": false,
-  "rank": 7
- },
- {
-  "keyword": "what is a good beginner strength training workout",
-  "source": "autocomplete",
-  "seed": "strength training for beginners",
-  "question": true,
   "rank": 7
  },
  {
@@ -812,7 +805,7 @@
   "rank": 8
  },
  {
-  "keyword": "strength training for beginners women over 40",
+  "keyword": "strength training for beginners no equipment",
   "source": "autocomplete",
   "seed": "strength training for beginners",
   "question": false,

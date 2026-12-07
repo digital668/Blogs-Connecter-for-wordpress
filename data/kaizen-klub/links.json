@@ -1,27 +1,6 @@
 {
  "internal": [
   {
-   "from": "https://blogs.kaizenklub.in/personal-trainer-near-me/",
-   "from_title": "Personal Trainer Near Me: How to Choose the Right Trainer for Your Fitness Goals",
-   "to": "https://blogs.kaizenklub.in/personal-trainer-near-me-koramangala/",
-   "anchor": "Personal Trainer Near me Koramangala, Bangalore",
-   "relevance": 0.33
-  },
-  {
-   "from": "https://blogs.kaizenklub.in/mma-classes-near-me-koramangala/",
-   "from_title": "MMA Classes Near Me in Koramangala: How to Choose the Right MMA Gym",
-   "to": "https://blogs.kaizenklub.in/personal-trainer-near-me-koramangala/",
-   "anchor": "Personal Trainer Near me Koramangala, Bangalore",
-   "relevance": 0.2
-  },
-  {
-   "from": "https://blogs.kaizenklub.in/what-to-eat-before-a-workout/",
-   "from_title": "What Should You Eat Before a Workout? A Beginner\u2019s Guide",
-   "to": "https://blogs.kaizenklub.in/what-to-eat-after-a-workout/",
-   "anchor": "What to Eat After a Workout: Indian Meals That Help Recovery",
-   "relevance": 0.22
-  },
-  {
    "from": "https://blogs.kaizenklub.in/strength-training-for-beginners-guide/",
    "from_title": "Strength Training for Beginners: Everything You Need to Know Before Joining a Gym",
    "to": "https://blogs.kaizenklub.in/gym-etiquette-for-beginners/",
@@ -48,6 +27,41 @@
    "to": "https://blogs.kaizenklub.in/gym-vs-fitness-studio/",
    "anchor": "Gym vs Fitness Studio: Which Is Right for You?",
    "relevance": 0.22
+  },
+  {
+   "from": "https://blogs.kaizenklub.in/strength-training-vs-weight-training/",
+   "from_title": "Strength Training vs Weight Training: What\u2019s the Difference?",
+   "to": "https://blogs.kaizenklub.in/strength-training-for-women/",
+   "anchor": "Strength Training for Women: Myths, Facts and How to Start",
+   "relevance": 0.25
+  },
+  {
+   "from": "https://blogs.kaizenklub.in/cardio-vs-strength-training-for-weight-loss/",
+   "from_title": "Cardio vs Strength Training for Weight Loss: Which Should You Choose?",
+   "to": "https://blogs.kaizenklub.in/strength-training-for-women/",
+   "anchor": "Strength Training for Women: Myths, Facts and How to Start",
+   "relevance": 0.2
+  },
+  {
+   "from": "https://blogs.kaizenklub.in/strength-training-for-beginners-guide/",
+   "from_title": "Strength Training for Beginners: Everything You Need to Know Before Joining a Gym",
+   "to": "https://blogs.kaizenklub.in/strength-training-for-women/",
+   "anchor": "Strength Training for Women: Myths, Facts and How to Start",
+   "relevance": 0.15
+  },
+  {
+   "from": "https://blogs.kaizenklub.in/best-gym-in-koramangala/",
+   "from_title": "Best Gym in Koramangala | Kaizen Klub Strength, Recovery & MMA",
+   "to": "https://blogs.kaizenklub.in/gym-with-sauna-and-ice-bath-bangalore/",
+   "anchor": "Gym with Sauna and Ice Bath in Bangalore: Why Recovery Matters",
+   "relevance": 0.17
+  },
+  {
+   "from": "https://blogs.kaizenklub.in/cold-plunge-benefits/",
+   "from_title": "Cold Plunge Benefits: What Happens to Your Body After an Ice Bath?",
+   "to": "https://blogs.kaizenklub.in/gym-with-sauna-and-ice-bath-bangalore/",
+   "anchor": "Gym with Sauna and Ice Bath in Bangalore: Why Recovery Matters",
+   "relevance": 0.15
   },
   {
    "from": "https://blogs.kaizenklub.in/strength-training-vs-weight-training/",
@@ -106,46 +120,11 @@
    "relevance": 0.22
   },
   {
-   "from": "https://blogs.kaizenklub.in/best-gym-in-koramangala/",
-   "from_title": "Best Gym in Koramangala | Kaizen Klub Strength, Recovery & MMA",
+   "from": "https://blogs.kaizenklub.in/best-unisex-gym-in-koramangala/",
+   "from_title": "Looking for the Best Unisex Gym in Koramangala? 9 Things to Check Before You Join",
    "to": "https://blogs.kaizenklub.in/body-transformation-gym-koramangala/",
    "anchor": "Best Gym in Koramangala for Body Transformation",
-   "relevance": 0.22
-  },
-  {
-   "from": "https://blogs.kaizenklub.in/strength-training-vs-weight-training/",
-   "from_title": "Strength Training vs Weight Training: What\u2019s the Difference?",
-   "to": "https://blogs.kaizenklub.in/strength-training-for-women/",
-   "anchor": "Strength Training for Women: Myths, Facts and How to Start",
-   "relevance": 0.25
-  },
-  {
-   "from": "https://blogs.kaizenklub.in/cardio-vs-strength-training-for-weight-loss/",
-   "from_title": "Cardio vs Strength Training for Weight Loss: Which Should You Choose?",
-   "to": "https://blogs.kaizenklub.in/strength-training-for-women/",
-   "anchor": "Strength Training for Women: Myths, Facts and How to Start",
    "relevance": 0.2
-  },
-  {
-   "from": "https://blogs.kaizenklub.in/strength-training-for-beginners-guide/",
-   "from_title": "Strength Training for Beginners: Everything You Need to Know Before Joining a Gym",
-   "to": "https://blogs.kaizenklub.in/strength-training-for-women/",
-   "anchor": "Strength Training for Women: Myths, Facts and How to Start",
-   "relevance": 0.15
-  },
-  {
-   "from": "https://blogs.kaizenklub.in/best-gym-in-koramangala/",
-   "from_title": "Best Gym in Koramangala | Kaizen Klub Strength, Recovery & MMA",
-   "to": "https://blogs.kaizenklub.in/gym-with-sauna-and-ice-bath-bangalore/",
-   "anchor": "Gym with Sauna and Ice Bath in Bangalore: Why Recovery Matters",
-   "relevance": 0.17
-  },
-  {
-   "from": "https://blogs.kaizenklub.in/cold-plunge-benefits/",
-   "from_title": "Cold Plunge Benefits: What Happens to Your Body After an Ice Bath?",
-   "to": "https://blogs.kaizenklub.in/gym-with-sauna-and-ice-bath-bangalore/",
-   "anchor": "Gym with Sauna and Ice Bath in Bangalore: Why Recovery Matters",
-   "relevance": 0.15
   },
   {
    "from": "https://blogs.kaizenklub.in/yoga-for-weight-loss/",

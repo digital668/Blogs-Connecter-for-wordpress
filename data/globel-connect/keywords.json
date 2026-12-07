@@ -21,13 +21,6 @@
   "rank": 0
  },
  {
-  "keyword": "b2b lead generation services",
-  "source": "autocomplete",
-  "seed": "b2b lead generation services",
-  "question": false,
-  "rank": 0
- },
- {
   "keyword": "best b2b lead generation companies",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
@@ -147,13 +140,6 @@
   "rank": 3
  },
  {
-  "keyword": "leading health tech companies",
-  "source": "autocomplete",
-  "seed": "healthcare lead generation",
-  "question": false,
-  "rank": 3
- },
- {
   "keyword": "healthcare lead jobs",
   "source": "autocomplete",
   "seed": "healthcare lead generation",
@@ -165,6 +151,13 @@
   "source": "autocomplete",
   "seed": "education lead generation",
   "question": false,
+  "rank": 3
+ },
+ {
+  "keyword": "how to be a good educational leader",
+  "source": "autocomplete",
+  "seed": "education lead generation",
+  "question": true,
   "rank": 3
  },
  {
@@ -183,6 +176,13 @@
  },
  {
   "keyword": "best b2b lead generation companies promise",
+  "source": "autocomplete",
+  "seed": "b2b lead generation services",
+  "question": false,
+  "rank": 3
+ },
+ {
+  "keyword": "b2b lead generation companies in pune",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
   "question": false,
@@ -210,7 +210,7 @@
   "rank": 4
  },
  {
-  "keyword": "b2b demand generation services",
+  "keyword": "b2b lead generation examples",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
   "question": false,
@@ -218,6 +218,13 @@
  },
  {
   "keyword": "best b2b lead generation companies fatrank",
+  "source": "autocomplete",
+  "seed": "b2b lead generation services",
+  "question": false,
+  "rank": 4
+ },
+ {
+  "keyword": "b2b lead generation companies in india",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
   "question": false,
@@ -238,21 +245,21 @@
   "rank": 5
  },
  {
-  "keyword": "b2b lead generation companies",
+  "keyword": "what is b2b lead generation",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
-  "question": false,
-  "rank": 5
- },
- {
-  "keyword": "b2b lead generation examples",
-  "source": "autocomplete",
-  "seed": "b2b lead generation services",
-  "question": false,
+  "question": true,
   "rank": 5
  },
  {
   "keyword": "top b2b lead generation companies in usa",
+  "source": "autocomplete",
+  "seed": "b2b lead generation services",
+  "question": false,
+  "rank": 5
+ },
+ {
+  "keyword": "b2b lead generation companies in dubai",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
   "question": false,
@@ -280,17 +287,10 @@
   "rank": 6
  },
  {
-  "keyword": "b2b lead generation companies in pune",
+  "keyword": "b2b lead generation job description",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
   "question": false,
-  "rank": 6
- },
- {
-  "keyword": "what is b2b lead generation",
-  "source": "autocomplete",
-  "seed": "b2b lead generation services",
-  "question": true,
   "rank": 6
  },
  {
@@ -315,14 +315,7 @@
   "rank": 7
  },
  {
-  "keyword": "b2b lead generation companies in india",
-  "source": "autocomplete",
-  "seed": "b2b lead generation services",
-  "question": false,
-  "rank": 7
- },
- {
-  "keyword": "b2b lead generation job description",
+  "keyword": "b2b lead generation jobs",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
   "question": false,
@@ -343,6 +336,13 @@
   "rank": 7
  },
  {
+  "keyword": "b2b lead generation companies",
+  "source": "autocomplete",
+  "seed": "b2b lead generation services",
+  "question": false,
+  "rank": 7
+ },
+ {
   "keyword": "b2b healthcare lead generation",
   "source": "autocomplete",
   "seed": "healthcare lead generation",
@@ -357,20 +357,6 @@
   "rank": 8
  },
  {
-  "keyword": "b2b lead generation companies in dubai",
-  "source": "autocomplete",
-  "seed": "b2b lead generation services",
-  "question": false,
-  "rank": 8
- },
- {
-  "keyword": "b2b lead generation jobs",
-  "source": "autocomplete",
-  "seed": "b2b lead generation services",
-  "question": false,
-  "rank": 8
- },
- {
   "keyword": "top 5 b2b lead generation companies in us",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
@@ -378,7 +364,7 @@
   "rank": 8
  },
  {
-  "keyword": "b2b lead generation companies in usa",
+  "keyword": "b2b lead generation companies in bangalore",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
   "question": false,
@@ -392,7 +378,7 @@
   "rank": 9
  },
  {
-  "keyword": "b2b lead generation companies in bangalore",
+  "keyword": "b2b lead generation companies in chennai",
   "source": "autocomplete",
   "seed": "b2b lead generation services",
   "question": false,
