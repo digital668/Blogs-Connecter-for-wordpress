@@ -456,5 +456,16 @@
   "usage": {},
   "est_cost_usd": 0.0,
   "drafts": 0
+ },
+ {
+  "at": "2026-12-11T16:25:28+00:00",
+  "model": "claude-sonnet-5-5",
+  "articles": 0,
+  "errors": {
+   "globel-connect": "401 invalid x-api-key (request_id: req_011ChvFTmu6rx6brDod43J44, path: /v1/messages, type: authentication_error)"
+  },
+  "usage": {},
+  "est_cost_usd": 0.0,
+  "drafts": 0
  }
 ]
